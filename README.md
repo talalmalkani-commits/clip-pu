@@ -1,6 +1,6 @@
 # CLiP-PU
 
-Code for the paper **"CLiP-PU: Leakage-free autism screening from incomplete diagnoses via privileged positive–unlabeled learning"** (submitted to *Machine Learning*).
+Code for the paper **"CLiP-PU: Leakage-free Positive-Unlabeled Learning via Privileged Information for Autism Screening"** (submitted to *Machine Learning*).
 
 CLiP-PU learns from labels that record an event (such as a diagnosis) when (i) the event is recorded for only some true positives, at a rate that depends on group and time, and (ii) the training data contain *consequences* of the recorded label that do not exist when the model is used. A cross-fitted **Helper model** sees the consequence features as privileged information and, together with group- and time-specific labelling frequencies, turns the recorded labels into soft positive–unlabeled targets. The **Final screening model** is trained on those targets using only the features available at prediction time. The **leakage signature test (LST)** flags consequence features from the timing of the label alone.
 
