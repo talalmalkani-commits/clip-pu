@@ -109,7 +109,7 @@ def final_other(learner, target, seed):
 def clip_target(s_tr, p_s, c, lam=LAMBDA):
     q = np.clip((1 - c) / c * p_s / (1 - p_s), 0, 1)
     t = (1 - lam) * (s_tr + (1 - s_tr) * q) + lam * np.clip(p_s / c, 0, 1)
-    return np.where(s_tr == 1, np.maximum(t, 0.5 if lam > 0 else 1.0), t)
+    return t
 
 def clip_fit(seed, s_tr, s_va, tag="real", c_mult=1.0, c_mode="sex_year", helper_p=None):
     p_s = helper(seed, s_tr, tag) if helper_p is None else helper_p

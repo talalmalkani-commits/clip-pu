@@ -39,11 +39,11 @@ def cross_fit_helper(X_priv, s, seed=0, k=5, params=None):
 
 def soft_targets(s, h_hat, c_hat, lam=0.5):
     """Soft PU targets (Eqs. 5-6): t = (1-lam)[s + (1-s) q] + lam * min(1, h/c), with q = min(1, (1-c)/c * h/(1-h)).
-    Labelled positives keep a target of at least 0.5 when lam > 0 (1 when lam = 0)."""
+    This is Eq. (6) of the paper exactly; there is no extra floor for labelled positives."""
     s = np.asarray(s, float)
     q = np.clip((1 - c_hat) / c_hat * h_hat / (1 - h_hat), 0, 1)
     t = (1 - lam) * (s + (1 - s) * q) + lam * np.clip(h_hat / c_hat, 0, 1)
-    return np.where(s == 1, np.maximum(t, 0.5 if lam > 0 else 1.0), t)
+    return t
 
 
 def clipping_diagnostics(h_hat, c_hat, w=None):

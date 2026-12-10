@@ -329,7 +329,6 @@ def clip_pu(tr, s_tr, ref, s_ref, te, final_cols, helper_cols, seed, lam=LAMBDA,
     else: c, c_g = estimate_c(tr, s_tr, ref, s_ref, c_mode, M)
     q = np.clip((1 - c) / c * p_s / (1 - p_s), 0, 1)
     t = (1 - lam) * (s_tr + (1 - s_tr) * q) + lam * np.clip(p_s / c, 0, 1)
-    t = np.where(s_tr == 1, np.maximum(t, 0.5 if lam > 0 else 1.0), t)
     m = lgb_fit(tr[final_cols], t, seed, soft=True)
     p = lgb_pred(m, te[final_cols])
     return (p, m, dict(c_g=c_g, p_s=p_s, t=t)) if return_parts else (p, m)

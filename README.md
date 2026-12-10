@@ -14,8 +14,9 @@ CLiP-PU learns from labels that record an event (such as a diagnosis) when (i) t
 | `scripts/nsch_setup.py` | Reads the raw NSCH 2016–2024 topical files, builds the label, assigns feature roles (Tier A/B/C) and the temporal split |
 | `scripts/run_revision.py` | Experiments R1–R7: PU and privileged-information baselines, other learners, misspecified c, semi-synthetic mechanisms, LST, variable accounting, Helper quality |
 | `scripts/run_clipping_and_bounds.py` | R8 clipping stress test, R9 Theorem 2/3 bounds vs empirical error, R10 test of a single labelling frequency (SCAR) |
+| `scripts/round3_experiments.py` | Round-3 experiments R11–R20: λ ablation with Eq. (6) exactly, MLP-family comparison, design-based Wald test, LST step contrast and piecewise trend, assumption sensitivity, Helper recalibration rule, 10-seed main comparison, survey weighting, intersectional fairness, 3 seeds for earlier single-seed tables |
 | `scripts/paired_bootstrap.py` | Paired design-based bootstrap (1,000 replicates) for the baseline comparisons |
-| `notebooks/clip_pu_nsch.ipynb` | One notebook that runs every experiment (E0–E12, R1–R7) and writes all tables and figures (runs on Kaggle CPU) |
+| `notebooks/clip_pu_nsch.ipynb` | One notebook that runs every experiment (E0–E12, R1–R7, R11–R20) and writes all tables and figures (runs on Kaggle CPU) |
 | `data/feature_roles.csv` | Role of each of the 350 NSCH columns (+2 derived), with the reason for every exclusion |
 
 ## Data
@@ -64,6 +65,8 @@ p = model.predict_proba(X_deploy_test)
 Any learner with `fit(X, y)` for targets in [0, 1] can be passed as `final_learner` (the paper also uses logistic regression and XGBoost).
 
 ## Reproducibility notes
+
+- Soft targets follow Eq. (6) exactly. An earlier version of the code also floored the target of labelled positives at 0.5; this never binds at λ = 0.5 (the value used for every main result) and was removed in round 3, when the λ ablation was rerun.
 
 - Seeds 0, 1 and 2 for every experiment with randomness; bootstrap replicates use fixed seeds.
 - No hyperparameter was tuned on the test years. LightGBM: 600 trees, learning rate 0.03, 31 leaves, min. 50 samples per leaf, subsample 0.8, column sample 0.8, L2 1.0.

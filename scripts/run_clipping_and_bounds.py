@@ -79,8 +79,8 @@ if which == "R9":
         if sd != 0: settings = settings[:1]
         for name, hh, cc in settings:
             q = np.clip((1 - cc) / cc * hh / (1 - hh), 0, 1)
-            # E[t^ | x~, z] with s ~ Bernoulli(h) (labelled positives floored at 0.5 as in the implementation)
-            t1 = np.maximum((1 - lam) * 1 + lam * np.clip(hh / cc, 0, 1), 0.5); t0 = (1 - lam) * q + lam * np.clip(hh / cc, 0, 1)
+            # E[t^ | x~, z] with s ~ Bernoulli(h) (Eq. 6)
+            t1 = (1 - lam) * 1 + lam * np.clip(hh / cc, 0, 1); t0 = (1 - lam) * q + lam * np.clip(hh / cc, 0, 1)
             m_hat = h * t1 + (1 - h) * t0
             m_true = np.minimum(1, h / c)                                                 # E[t | x~, z] (Theorem 1)
             kap = (1 - lam) * (1 - cc) / (cc * (1 - hh)) + lam / cc
