@@ -1,353 +1,353 @@
-variable,role,reason
-SC_SEX,Tier A,Fixed before any diagnosis
-SC_AGE_YEARS,Tier A,Fixed before any diagnosis
-SC_RACE_R,Tier A,Fixed before any diagnosis
-SC_HISPANIC_R,Tier A,Fixed before any diagnosis
-BIRTHWT,Tier A,Fixed before any diagnosis
-BIRTHWT_L,Tier A,Fixed before any diagnosis
-BIRTHWT_VL,Tier A,Fixed before any diagnosis
-BIRTHWT_OZ_S,Tier A,Fixed before any diagnosis
-K2Q05,Tier A,Fixed before any diagnosis
-BORNUSA,Tier A,Fixed before any diagnosis
-K6Q40,Tier A,Fixed before any diagnosis
-AGEPOS4,Tier A,Fixed before any diagnosis
-A1_AGE_AT_BIRTH,Tier A,Fixed before any diagnosis
-A2_AGE_AT_BIRTH,Tier A,Fixed before any diagnosis
-A1_BORN,Tier A,Fixed before any diagnosis
-A2_BORN,Tier A,Fixed before any diagnosis
-A1_GRADE,Tier A,Fixed before any diagnosis
-A2_GRADE,Tier A,Fixed before any diagnosis
-A1_SEX,Tier A,Fixed before any diagnosis
-A2_SEX,Tier A,Fixed before any diagnosis
-A1_RELATION,Tier A,Fixed before any diagnosis
-A1_MARITAL,Tier A,Fixed before any diagnosis
-HIGRADE,Tier A,Fixed before any diagnosis
-HOUSE_GEN,Tier A,Fixed before any diagnosis
-HHLANGUAGE,Tier A,Fixed before any diagnosis
-TOTKIDS_R,Tier A,Fixed before any diagnosis
-TOTMALE,Tier A,Fixed before any diagnosis
-TOTFEMALE,Tier A,Fixed before any diagnosis
-TOTAGE_0_5,Tier A,Fixed before any diagnosis
-TOTAGE_6_11,Tier A,Fixed before any diagnosis
-TOTAGE_12_17,Tier A,Fixed before any diagnosis
-FAMCOUNT,Tier A,Fixed before any diagnosis
-HHCOUNT,Tier A,Fixed before any diagnosis
-METRO_YN,Tier A,Fixed before any diagnosis
-FPL_I1,Tier A,Fixed before any diagnosis
-FOODSIT,Tier A,Fixed before any diagnosis
-K11Q61,Tier A,Fixed before any diagnosis
-K11Q62,Tier A,Fixed before any diagnosis
-S9Q34,Tier A,Fixed before any diagnosis
-ACE1,Tier A,Fixed before any diagnosis
-ACE3,Tier A,Fixed before any diagnosis
-ACE4,Tier A,Fixed before any diagnosis
-ACE5,Tier A,Fixed before any diagnosis
-ACE6,Tier A,Fixed before any diagnosis
-ACE7,Tier A,Fixed before any diagnosis
-ACE8,Tier A,Fixed before any diagnosis
-ACE9,Tier A,Fixed before any diagnosis
-ACE10,Tier A,Fixed before any diagnosis
-K9Q40,Tier A,Fixed before any diagnosis
-K9Q41,Tier A,Fixed before any diagnosis
-K11Q43R,Tier A,Fixed before any diagnosis
-K10Q11,Tier A,Fixed before any diagnosis
-K10Q12,Tier A,Fixed before any diagnosis
-K10Q13,Tier A,Fixed before any diagnosis
-K10Q14,Tier A,Fixed before any diagnosis
-K10Q20,Tier A,Fixed before any diagnosis
-K10Q22,Tier A,Fixed before any diagnosis
-K10Q23,Tier A,Fixed before any diagnosis
-K10Q30,Tier A,Fixed before any diagnosis
-K10Q31,Tier A,Fixed before any diagnosis
-K10Q40_R,Tier A,Fixed before any diagnosis
-K2Q30A,Tier B,Health and functioning at a screening visit
-K2Q31A,Tier B,Health and functioning at a screening visit
-K2Q32A,Tier B,Health and functioning at a screening visit
-K2Q33A,Tier B,Health and functioning at a screening visit
-K2Q34A,Tier B,Health and functioning at a screening visit
-K2Q36A,Tier B,Health and functioning at a screening visit
-K2Q37A,Tier B,Health and functioning at a screening visit
-K2Q38A,Tier B,Health and functioning at a screening visit
-K2Q40A,Tier B,Health and functioning at a screening visit
-K2Q42A,Tier B,Health and functioning at a screening visit
-K2Q43B,Tier B,Health and functioning at a screening visit
-K2Q60A,Tier B,Health and functioning at a screening visit
-K2Q61A,Tier B,Health and functioning at a screening visit
-DOWNSYN,Tier B,Health and functioning at a screening visit
-ALLERGIES,Tier B,Health and functioning at a screening visit
-HEADACHE,Tier B,Health and functioning at a screening visit
-HEART,Tier B,Health and functioning at a screening visit
-BLOOD,Tier B,Health and functioning at a screening visit
-CYSTFIB,Tier B,Health and functioning at a screening visit
-BLINDNESS,Tier B,Health and functioning at a screening visit
-K2Q01,Tier B,Health and functioning at a screening visit
-K2Q01_D,Tier B,Health and functioning at a screening visit
-BMICLASS,Tier B,Health and functioning at a screening visit
-HEIGHT,Tier B,Health and functioning at a screening visit
-WEIGHT,Tier B,Health and functioning at a screening visit
-BREATHING,Tier B,Health and functioning at a screening visit
-STOMACH,Tier B,Health and functioning at a screening visit
-SWALLOWING,Tier B,Health and functioning at a screening visit
-PHYSICALPAIN,Tier B,Health and functioning at a screening visit
-HANDS,Tier B,Health and functioning at a screening visit
-COORDINATION,Tier B,Health and functioning at a screening visit
-TOOTHACHES,Tier B,Health and functioning at a screening visit
-GUMBLEED,Tier B,Health and functioning at a screening visit
-CAVITIES,Tier B,Health and functioning at a screening visit
-MAKEFRIEND,Tier B,Health and functioning at a screening visit
-MEMORYCOND,Tier B,Health and functioning at a screening visit
-DRESSING,Tier B,Health and functioning at a screening visit
-ERRANDALONE,Tier B,Health and functioning at a screening visit
-WALKSTAIRS,Tier B,Health and functioning at a screening visit
-HOURSLEEP,Tier B,Health and functioning at a screening visit
-HOURSLEEP05,Tier B,Health and functioning at a screening visit
-BEDTIME,Tier B,Health and functioning at a screening visit
-PHYSACTIV,Tier B,Health and functioning at a screening visit
-K6Q70_R,Tier B,Health and functioning at a screening visit
-K6Q71_R,Tier B,Health and functioning at a screening visit
-K6Q72_R,Tier B,Health and functioning at a screening visit
-K6Q73_R,Tier B,Health and functioning at a screening visit
-K7Q70_R,Tier B,Health and functioning at a screening visit
-K7Q82_R,Tier B,Health and functioning at a screening visit
-K7Q83_R,Tier B,Health and functioning at a screening visit
-K7Q84_R,Tier B,Health and functioning at a screening visit
-K7Q85_R,Tier B,Health and functioning at a screening visit
-DISTRACTED,Tier B,Health and functioning at a screening visit
-PLAYWELL,Tier B,Health and functioning at a screening visit
-HURTSAD,Tier B,Health and functioning at a screening visit
-CLEAREXP,Tier B,Health and functioning at a screening visit
-RECOGABC,Tier B,Health and functioning at a screening visit
-RECOGBEGIN,Tier B,Health and functioning at a screening visit
-WRITENAME,Tier B,Health and functioning at a screening visit
-REPEATED,Tier B,Health and functioning at a screening visit
-K7Q02R_R,Tier B,Health and functioning at a screening visit
-K7Q04R_R,Tier B,Health and functioning at a screening visit
-K7Q30,Tier B,Health and functioning at a screening visit
-K7Q31,Tier B,Health and functioning at a screening visit
-K7Q32,Tier B,Health and functioning at a screening visit
-K7Q33,Tier B,Health and functioning at a screening visit
-K7Q37,Tier B,Health and functioning at a screening visit
-K7Q38,Tier B,Health and functioning at a screening visit
-STARTSCHOOL,Tier B,Health and functioning at a screening visit
-K6Q60_R,Tier B,Health and functioning at a screening visit
-K6Q61_R,Tier B,Health and functioning at a screening visit
-K8Q11,Tier B,Health and functioning at a screening visit
-K8Q21,Tier B,Health and functioning at a screening visit
-K8Q30,Tier B,Health and functioning at a screening visit
-K8Q35,Tier B,Health and functioning at a screening visit
-K9Q96,Tier B,Health and functioning at a screening visit
-HOPEFUL,Tier B,Health and functioning at a screening visit
-STRENGTHS,Tier B,Health and functioning at a screening visit
-TALKABOUT,Tier B,Health and functioning at a screening visit
-WKTOSOLVE,Tier B,Health and functioning at a screening visit
-A1_MENTHEALTH,Tier B,Health and functioning at a screening visit
-A1_PHYSHEALTH,Tier B,Health and functioning at a screening visit
-A2_MENTHEALTH,Tier B,Health and functioning at a screening visit
-A2_PHYSHEALTH,Tier B,Health and functioning at a screening visit
-WGTCONC,Tier B,Health and functioning at a screening visit
-K10Q41_R,Tier B,Health and functioning at a screening visit
-SC_CSHCN,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-SC_K2Q10,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-SC_K2Q11,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-SC_K2Q12,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-SC_K2Q13,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-SC_K2Q14,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-SC_K2Q15,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-SC_K2Q16,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-SC_K2Q17,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-SC_K2Q18,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-SC_K2Q19,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-SC_K2Q20,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-SC_K2Q21,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-SC_K2Q22,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-SC_K2Q23,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-TOTCSHCN,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-TOTNONSHCN,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-K4Q36,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-K4Q37,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-K4Q38,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-SPCSERVMO,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-K6Q15,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-SESCURRSVC,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-SESPLANMO,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-SESPLANYR,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-K4Q22_R,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-K4Q23,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-TREATNEED,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-K4Q24_R,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-K4Q26,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-K5Q10,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-K5Q11,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-K5Q20_R,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-K5Q21,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-K5Q22,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-K5Q30,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-K5Q31_R,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-K5Q32,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-HCABILITY,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-HCEXTENT,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-HOWMUCH,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-ARRANGEHC,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-ATHOMEHC,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-CUTHOURS,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-STOPWORK,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-AVOIDCHG,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-K6Q27,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-C4Q04,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-K8Q31,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-K8Q32,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-K8Q34,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-WRITEPLAN,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-RECEIVECOPY,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-BESTFORCHILD,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-DISCUSSOPT,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-RAISECONC,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-GAINSKILLS,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-POSCHOICE,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-CHANGEAGE,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-TREATADULT,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-TREATCHILD,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-HEALTHKNOW,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-KEEPINSADULT,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-DOCPRIVATE,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-K6Q10,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-K6Q12,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-K6Q13A,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-K6Q13B,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-K6Q14A,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-K6Q14B,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-INSTYPE,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-CURRINS,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-K12Q12,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-K4Q27,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-K4Q28X04,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-K11Q60,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-ADDTREAT,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-K2Q31D,Tier C,"Consequence of diagnosis or care (privileged, training only)"
-AUTISMMED,Label-defining,Removed from all tiers (defines or follows from the autism label)
-AUTISMTREAT,Label-defining,Removed from all tiers (defines or follows from the autism label)
-K2Q35A,Label-defining,Removed from all tiers (defines or follows from the autism label)
-K2Q35B,Label-defining,Removed from all tiers (defines or follows from the autism label)
-K2Q35C,Label-defining,Removed from all tiers (defines or follows from the autism label)
-K2Q35D,Label-defining,Removed from all tiers (defines or follows from the autism label)
-K2Q35A_1_YEARS,Label-defining,Removed from all tiers (defines or follows from the autism label)
-YEAR,Survey year,Used for splits and labelling frequency only
-A1_AGE,Excluded,Redundant recode of a retained variable
-A1_GRADE_IF,Excluded,"Survey design, identifiers, weights, imputation flags"
-A2_AGE,Excluded,Redundant recode of a retained variable
-A2_MARITAL,Excluded,Second-caregiver or migration detail
-A2_RELATION,Excluded,Second-caregiver or migration detail
-ALLERGIES_CURR,Excluded,Skip-pattern follow-up of a condition
-ALLERGIES_DESC,Excluded,Skip-pattern follow-up of a condition
-APPOINTMENT,Excluded,"Health-care access, use or insurance detail (role ambiguous)"
-AVAILABLE,Excluded,"Health-care access, use or insurance detail (role ambiguous)"
-BLOOD_DESC,Excluded,Skip-pattern follow-up of a condition
-BREASTFEDEND_DAY_S,Excluded,Asked only for ages 0-5
-BREASTFEDEND_MO_S,Excluded,Asked only for ages 0-5
-BREASTFEDEND_WK_S,Excluded,Asked only for ages 0-5
-CBSAFP_YN,Excluded,Redundant recode of a retained variable
-CERPALS_DESC,Excluded,Skip-pattern follow-up of a condition
-CURRCOV,Excluded,"Health-care access, use or insurance detail (role ambiguous)"
-DENTALSERV1,Excluded,"Health-care access, use or insurance detail (role ambiguous)"
-DENTALSERV2,Excluded,"Health-care access, use or insurance detail (role ambiguous)"
-DENTALSERV3,Excluded,"Health-care access, use or insurance detail (role ambiguous)"
-DENTALSERV4,Excluded,"Health-care access, use or insurance detail (role ambiguous)"
-DENTALSERV5,Excluded,"Health-care access, use or insurance detail (role ambiguous)"
-DENTALSERV6,Excluded,"Health-care access, use or insurance detail (role ambiguous)"
-DENTALSERV7,Excluded,"Health-care access, use or insurance detail (role ambiguous)"
-DENTISTVISIT,Excluded,"Health-care access, use or insurance detail (role ambiguous)"
-DOCROOM,Excluded,"Health-care access, use or insurance detail (role ambiguous)"
-FIPSST,Excluded,"Survey design, identifiers, weights, imputation flags"
-FORMTYPE,Excluded,"Survey design, identifiers, weights, imputation flags"
-FPL_I2,Excluded,Redundant recode of a retained variable
-FPL_I3,Excluded,Redundant recode of a retained variable
-FPL_I4,Excluded,Redundant recode of a retained variable
-FPL_I5,Excluded,Redundant recode of a retained variable
-FPL_I6,Excluded,Redundant recode of a retained variable
-FPL_IF,Excluded,"Survey design, identifiers, weights, imputation flags"
-FRSTFORMULA_DAY_S,Excluded,Asked only for ages 0-5
-FRSTFORMULA_MO_S,Excluded,Asked only for ages 0-5
-FRSTFORMULA_WK_S,Excluded,Asked only for ages 0-5
-FRSTSOLIDS_DAY_S,Excluded,Asked only for ages 0-5
-FRSTSOLIDS_MO_S,Excluded,Asked only for ages 0-5
-FRSTSOLIDS_WK_S,Excluded,Asked only for ages 0-5
-FWC,Excluded,"Survey design, identifiers, weights, imputation flags"
-GOFORHELP,Excluded,"Health-care access, use or insurance detail (role ambiguous)"
-HCCOVOTH,Excluded,"Health-care access, use or insurance detail (role ambiguous)"
-HEADACHE_CURR,Excluded,Skip-pattern follow-up of a condition
-HEADACHE_DESC,Excluded,Skip-pattern follow-up of a condition
-HEART_CURR,Excluded,Skip-pattern follow-up of a condition
-HEART_DESC,Excluded,Skip-pattern follow-up of a condition
-HHID,Excluded,"Survey design, identifiers, weights, imputation flags"
-HIGRADE_TVIS,Excluded,Redundant recode of a retained variable
-HOSPITALER,Excluded,"Health-care access, use or insurance detail (role ambiguous)"
-INSGAP,Excluded,"Health-care access, use or insurance detail (role ambiguous)"
-ISSUECOST,Excluded,"Health-care access, use or insurance detail (role ambiguous)"
-K11Q03R,Excluded,"Health-care access, use or insurance detail (role ambiguous)"
-K12Q03,Excluded,"Health-care access, use or insurance detail (role ambiguous)"
-K12Q04,Excluded,"Health-care access, use or insurance detail (role ambiguous)"
-K2Q30B,Excluded,Skip-pattern follow-up of a condition
-K2Q30C,Excluded,Skip-pattern follow-up of a condition
-K2Q31B,Excluded,Skip-pattern follow-up of a condition
-K2Q31C,Excluded,Skip-pattern follow-up of a condition
-K2Q32B,Excluded,Skip-pattern follow-up of a condition
-K2Q32C,Excluded,Skip-pattern follow-up of a condition
-K2Q33B,Excluded,Skip-pattern follow-up of a condition
-K2Q33C,Excluded,Skip-pattern follow-up of a condition
-K2Q34B,Excluded,Skip-pattern follow-up of a condition
-K2Q34C,Excluded,Skip-pattern follow-up of a condition
-K2Q36B,Excluded,Skip-pattern follow-up of a condition
-K2Q36C,Excluded,Skip-pattern follow-up of a condition
-K2Q37B,Excluded,Skip-pattern follow-up of a condition
-K2Q37C,Excluded,Skip-pattern follow-up of a condition
-K2Q38B,Excluded,Skip-pattern follow-up of a condition
-K2Q38C,Excluded,Skip-pattern follow-up of a condition
-K2Q40B,Excluded,Skip-pattern follow-up of a condition
-K2Q40C,Excluded,Skip-pattern follow-up of a condition
-K2Q42B,Excluded,Skip-pattern follow-up of a condition
-K2Q42C,Excluded,Skip-pattern follow-up of a condition
-K2Q60B,Excluded,Skip-pattern follow-up of a condition
-K2Q60C,Excluded,Skip-pattern follow-up of a condition
-K3Q04_R,Excluded,"Health-care access, use or insurance detail (role ambiguous)"
-K3Q20,Excluded,"Health-care access, use or insurance detail (role ambiguous)"
-K3Q21B,Excluded,"Health-care access, use or insurance detail (role ambiguous)"
-K3Q22,Excluded,"Health-care access, use or insurance detail (role ambiguous)"
-K3Q25,Excluded,"Health-care access, use or insurance detail (role ambiguous)"
-K4Q01,Excluded,"Health-care access, use or insurance detail (role ambiguous)"
-K4Q04_R,Excluded,"Health-care access, use or insurance detail (role ambiguous)"
-K4Q20R,Excluded,"Health-care access, use or insurance detail (role ambiguous)"
-K4Q28X01,Excluded,"Health-care access, use or insurance detail (role ambiguous)"
-K4Q28X02,Excluded,"Health-care access, use or insurance detail (role ambiguous)"
-K4Q28X03,Excluded,"Health-care access, use or insurance detail (role ambiguous)"
-K4Q28X05,Excluded,"Health-care access, use or insurance detail (role ambiguous)"
-K4Q28X_EAR,Excluded,"Health-care access, use or insurance detail (role ambiguous)"
-K5Q40,Excluded,"Health-care access, use or insurance detail (role ambiguous)"
-K5Q41,Excluded,"Health-care access, use or insurance detail (role ambiguous)"
-K5Q42,Excluded,"Health-care access, use or insurance detail (role ambiguous)"
-K5Q43,Excluded,"Health-care access, use or insurance detail (role ambiguous)"
-K5Q44,Excluded,"Health-care access, use or insurance detail (role ambiguous)"
-K6Q41R_STILL,Excluded,Asked only for ages 0-5
-K6Q42R_NEVER,Excluded,Asked only for ages 0-5
-K6Q43R_NEVER,Excluded,Asked only for ages 0-5
-LIVEUSA_MO,Excluded,Second-caregiver or migration detail
-LIVEUSA_YR,Excluded,Second-caregiver or migration detail
-MPC_YN,Excluded,Redundant recode of a retained variable
-NOTELIG,Excluded,"Health-care access, use or insurance detail (role ambiguous)"
-NOTOPEN,Excluded,"Health-care access, use or insurance detail (role ambiguous)"
-S4Q01,Excluded,"Health-care access, use or insurance detail (role ambiguous)"
-SC_AGE_LT10,Excluded,Redundant recode of a retained variable
-SC_AGE_LT4,Excluded,Redundant recode of a retained variable
-SC_AGE_LT6,Excluded,Redundant recode of a retained variable
-SC_AGE_LT9,Excluded,Redundant recode of a retained variable
-SC_AIAN,Excluded,Redundant recode of a retained variable
-SC_ASIAN,Excluded,Redundant recode of a retained variable
-SC_HISPANIC_R_IF,Excluded,"Survey design, identifiers, weights, imputation flags"
-SC_NHPI,Excluded,Redundant recode of a retained variable
-SC_RACER,Excluded,Redundant recode of a retained variable
-SC_RACE_R_IF,Excluded,"Survey design, identifiers, weights, imputation flags"
-SC_SEX_IF,Excluded,"Survey design, identifiers, weights, imputation flags"
-STRATUM,Excluded,"Survey design, identifiers, weights, imputation flags"
-TRANSPORTCC,Excluded,"Health-care access, use or insurance detail (role ambiguous)"
-TRICARE,Excluded,"Health-care access, use or insurance detail (role ambiguous)"
-USUALGO,Excluded,"Health-care access, use or insurance detail (role ambiguous)"
-USUALSICK,Excluded,"Health-care access, use or insurance detail (role ambiguous)"
+variable,role,rule,reason
+SC_SEX,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+SC_AGE_YEARS,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+SC_RACE_R,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+SC_HISPANIC_R,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+BIRTHWT,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+BIRTHWT_L,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+BIRTHWT_VL,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+BIRTHWT_OZ_S,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+K2Q05,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+BORNUSA,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+K6Q40,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+AGEPOS4,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+A1_AGE_AT_BIRTH,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+A2_AGE_AT_BIRTH,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+A1_BORN,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+A2_BORN,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+A1_GRADE,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+A2_GRADE,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+A1_SEX,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+A2_SEX,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+A1_RELATION,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+A1_MARITAL,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+HIGRADE,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+HOUSE_GEN,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+HHLANGUAGE,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+TOTKIDS_R,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+TOTMALE,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+TOTFEMALE,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+TOTAGE_0_5,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+TOTAGE_6_11,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+TOTAGE_12_17,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+FAMCOUNT,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+HHCOUNT,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+METRO_YN,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+FPL_I1,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+FOODSIT,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+K11Q61,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+K11Q62,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+S9Q34,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+ACE1,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+ACE3,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+ACE4,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+ACE5,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+ACE6,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+ACE7,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+ACE8,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+ACE9,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+ACE10,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+K9Q40,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+K9Q41,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+K11Q43R,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+K10Q11,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+K10Q12,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+K10Q13,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+K10Q14,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+K10Q20,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+K10Q22,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+K10Q23,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+K10Q30,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+K10Q31,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+K10Q40_R,Tier A,Rule 2 (fixed at birth or by family circumstances),Fixed before any diagnosis
+K2Q30A,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+K2Q31A,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+K2Q32A,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+K2Q33A,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+K2Q34A,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+K2Q36A,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+K2Q37A,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+K2Q38A,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+K2Q40A,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+K2Q42A,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+K2Q43B,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+K2Q60A,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+K2Q61A,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+DOWNSYN,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+ALLERGIES,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+HEADACHE,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+HEART,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+BLOOD,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+CYSTFIB,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+BLINDNESS,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+K2Q01,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+K2Q01_D,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+BMICLASS,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+HEIGHT,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+WEIGHT,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+BREATHING,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+STOMACH,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+SWALLOWING,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+PHYSICALPAIN,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+HANDS,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+COORDINATION,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+TOOTHACHES,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+GUMBLEED,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+CAVITIES,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+MAKEFRIEND,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+MEMORYCOND,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+DRESSING,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+ERRANDALONE,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+WALKSTAIRS,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+HOURSLEEP,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+HOURSLEEP05,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+BEDTIME,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+PHYSACTIV,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+K6Q70_R,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+K6Q71_R,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+K6Q72_R,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+K6Q73_R,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+K7Q70_R,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+K7Q82_R,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+K7Q83_R,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+K7Q84_R,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+K7Q85_R,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+DISTRACTED,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+PLAYWELL,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+HURTSAD,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+CLEAREXP,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+RECOGABC,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+RECOGBEGIN,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+WRITENAME,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+REPEATED,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+K7Q02R_R,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+K7Q04R_R,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+K7Q30,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+K7Q31,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+K7Q32,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+K7Q33,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+K7Q37,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+K7Q38,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+STARTSCHOOL,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+K6Q60_R,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+K6Q61_R,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+K8Q11,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+K8Q21,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+K8Q30,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+K8Q35,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+K9Q96,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+HOPEFUL,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+STRENGTHS,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+TALKABOUT,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+WKTOSOLVE,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+A1_MENTHEALTH,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+A1_PHYSHEALTH,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+A2_MENTHEALTH,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+A2_PHYSHEALTH,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+WGTCONC,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+K10Q41_R,Tier B,Rule 3 (current health or functioning reportable without a diagnosis),Health and functioning at a screening visit
+SC_CSHCN,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+SC_K2Q10,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+SC_K2Q11,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+SC_K2Q12,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+SC_K2Q13,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+SC_K2Q14,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+SC_K2Q15,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+SC_K2Q16,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+SC_K2Q17,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+SC_K2Q18,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+SC_K2Q19,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+SC_K2Q20,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+SC_K2Q21,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+SC_K2Q22,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+SC_K2Q23,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+TOTCSHCN,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+TOTNONSHCN,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+K4Q36,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+K4Q37,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+K4Q38,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+SPCSERVMO,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+K6Q15,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+SESCURRSVC,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+SESPLANMO,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+SESPLANYR,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+K4Q22_R,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+K4Q23,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+TREATNEED,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+K4Q24_R,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+K4Q26,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+K5Q10,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+K5Q11,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+K5Q20_R,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+K5Q21,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+K5Q22,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+K5Q30,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+K5Q31_R,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+K5Q32,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+HCABILITY,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+HCEXTENT,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+HOWMUCH,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+ARRANGEHC,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+ATHOMEHC,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+CUTHOURS,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+STOPWORK,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+AVOIDCHG,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+K6Q27,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+C4Q04,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+K8Q31,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+K8Q32,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+K8Q34,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+WRITEPLAN,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+RECEIVECOPY,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+BESTFORCHILD,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+DISCUSSOPT,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+RAISECONC,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+GAINSKILLS,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+POSCHOICE,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+CHANGEAGE,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+TREATADULT,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+TREATCHILD,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+HEALTHKNOW,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+KEEPINSADULT,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+DOCPRIVATE,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+K6Q10,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+K6Q12,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+K6Q13A,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+K6Q13B,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+K6Q14A,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+K6Q14B,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+INSTYPE,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+CURRINS,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+K12Q12,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+K4Q27,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+K4Q28X04,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+K11Q60,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+ADDTREAT,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+K2Q31D,Tier C,"Rule 1 (presupposes services, a plan, a payer or a care decision)","Consequence of diagnosis or care (privileged, training only)"
+AUTISMMED,Label-defining,Not assigned (excluded or label/design variable),Removed from all tiers (defines or follows from the autism label)
+AUTISMTREAT,Label-defining,Not assigned (excluded or label/design variable),Removed from all tiers (defines or follows from the autism label)
+K2Q35A,Label-defining,Not assigned (excluded or label/design variable),Removed from all tiers (defines or follows from the autism label)
+K2Q35B,Label-defining,Not assigned (excluded or label/design variable),Removed from all tiers (defines or follows from the autism label)
+K2Q35C,Label-defining,Not assigned (excluded or label/design variable),Removed from all tiers (defines or follows from the autism label)
+K2Q35D,Label-defining,Not assigned (excluded or label/design variable),Removed from all tiers (defines or follows from the autism label)
+K2Q35A_1_YEARS,Label-defining,Not assigned (excluded or label/design variable),Removed from all tiers (defines or follows from the autism label)
+YEAR,Survey year,Not assigned (excluded or label/design variable),Used for splits and labelling frequency only
+A1_AGE,Excluded,Not assigned (excluded or label/design variable),Redundant recode of a retained variable
+A1_GRADE_IF,Excluded,Not assigned (excluded or label/design variable),"Survey design, identifiers, weights, imputation flags"
+A2_AGE,Excluded,Not assigned (excluded or label/design variable),Redundant recode of a retained variable
+A2_MARITAL,Excluded,Not assigned (excluded or label/design variable),Second-caregiver or migration detail
+A2_RELATION,Excluded,Not assigned (excluded or label/design variable),Second-caregiver or migration detail
+ALLERGIES_CURR,Excluded,Not assigned (excluded or label/design variable),Skip-pattern follow-up of a condition
+ALLERGIES_DESC,Excluded,Not assigned (excluded or label/design variable),Skip-pattern follow-up of a condition
+APPOINTMENT,Excluded,Not assigned (excluded or label/design variable),"Health-care access, use or insurance detail (role ambiguous)"
+AVAILABLE,Excluded,Not assigned (excluded or label/design variable),"Health-care access, use or insurance detail (role ambiguous)"
+BLOOD_DESC,Excluded,Not assigned (excluded or label/design variable),Skip-pattern follow-up of a condition
+BREASTFEDEND_DAY_S,Excluded,Not assigned (excluded or label/design variable),Asked only for ages 0-5
+BREASTFEDEND_MO_S,Excluded,Not assigned (excluded or label/design variable),Asked only for ages 0-5
+BREASTFEDEND_WK_S,Excluded,Not assigned (excluded or label/design variable),Asked only for ages 0-5
+CBSAFP_YN,Excluded,Not assigned (excluded or label/design variable),Redundant recode of a retained variable
+CERPALS_DESC,Excluded,Not assigned (excluded or label/design variable),Skip-pattern follow-up of a condition
+CURRCOV,Excluded,Not assigned (excluded or label/design variable),"Health-care access, use or insurance detail (role ambiguous)"
+DENTALSERV1,Excluded,Not assigned (excluded or label/design variable),"Health-care access, use or insurance detail (role ambiguous)"
+DENTALSERV2,Excluded,Not assigned (excluded or label/design variable),"Health-care access, use or insurance detail (role ambiguous)"
+DENTALSERV3,Excluded,Not assigned (excluded or label/design variable),"Health-care access, use or insurance detail (role ambiguous)"
+DENTALSERV4,Excluded,Not assigned (excluded or label/design variable),"Health-care access, use or insurance detail (role ambiguous)"
+DENTALSERV5,Excluded,Not assigned (excluded or label/design variable),"Health-care access, use or insurance detail (role ambiguous)"
+DENTALSERV6,Excluded,Not assigned (excluded or label/design variable),"Health-care access, use or insurance detail (role ambiguous)"
+DENTALSERV7,Excluded,Not assigned (excluded or label/design variable),"Health-care access, use or insurance detail (role ambiguous)"
+DENTISTVISIT,Excluded,Not assigned (excluded or label/design variable),"Health-care access, use or insurance detail (role ambiguous)"
+DOCROOM,Excluded,Not assigned (excluded or label/design variable),"Health-care access, use or insurance detail (role ambiguous)"
+FIPSST,Excluded,Not assigned (excluded or label/design variable),"Survey design, identifiers, weights, imputation flags"
+FORMTYPE,Excluded,Not assigned (excluded or label/design variable),"Survey design, identifiers, weights, imputation flags"
+FPL_I2,Excluded,Not assigned (excluded or label/design variable),Redundant recode of a retained variable
+FPL_I3,Excluded,Not assigned (excluded or label/design variable),Redundant recode of a retained variable
+FPL_I4,Excluded,Not assigned (excluded or label/design variable),Redundant recode of a retained variable
+FPL_I5,Excluded,Not assigned (excluded or label/design variable),Redundant recode of a retained variable
+FPL_I6,Excluded,Not assigned (excluded or label/design variable),Redundant recode of a retained variable
+FPL_IF,Excluded,Not assigned (excluded or label/design variable),"Survey design, identifiers, weights, imputation flags"
+FRSTFORMULA_DAY_S,Excluded,Not assigned (excluded or label/design variable),Asked only for ages 0-5
+FRSTFORMULA_MO_S,Excluded,Not assigned (excluded or label/design variable),Asked only for ages 0-5
+FRSTFORMULA_WK_S,Excluded,Not assigned (excluded or label/design variable),Asked only for ages 0-5
+FRSTSOLIDS_DAY_S,Excluded,Not assigned (excluded or label/design variable),Asked only for ages 0-5
+FRSTSOLIDS_MO_S,Excluded,Not assigned (excluded or label/design variable),Asked only for ages 0-5
+FRSTSOLIDS_WK_S,Excluded,Not assigned (excluded or label/design variable),Asked only for ages 0-5
+FWC,Excluded,Not assigned (excluded or label/design variable),"Survey design, identifiers, weights, imputation flags"
+GOFORHELP,Excluded,Not assigned (excluded or label/design variable),"Health-care access, use or insurance detail (role ambiguous)"
+HCCOVOTH,Excluded,Not assigned (excluded or label/design variable),"Health-care access, use or insurance detail (role ambiguous)"
+HEADACHE_CURR,Excluded,Not assigned (excluded or label/design variable),Skip-pattern follow-up of a condition
+HEADACHE_DESC,Excluded,Not assigned (excluded or label/design variable),Skip-pattern follow-up of a condition
+HEART_CURR,Excluded,Not assigned (excluded or label/design variable),Skip-pattern follow-up of a condition
+HEART_DESC,Excluded,Not assigned (excluded or label/design variable),Skip-pattern follow-up of a condition
+HHID,Excluded,Not assigned (excluded or label/design variable),"Survey design, identifiers, weights, imputation flags"
+HIGRADE_TVIS,Excluded,Not assigned (excluded or label/design variable),Redundant recode of a retained variable
+HOSPITALER,Excluded,Not assigned (excluded or label/design variable),"Health-care access, use or insurance detail (role ambiguous)"
+INSGAP,Excluded,Not assigned (excluded or label/design variable),"Health-care access, use or insurance detail (role ambiguous)"
+ISSUECOST,Excluded,Not assigned (excluded or label/design variable),"Health-care access, use or insurance detail (role ambiguous)"
+K11Q03R,Excluded,Not assigned (excluded or label/design variable),"Health-care access, use or insurance detail (role ambiguous)"
+K12Q03,Excluded,Not assigned (excluded or label/design variable),"Health-care access, use or insurance detail (role ambiguous)"
+K12Q04,Excluded,Not assigned (excluded or label/design variable),"Health-care access, use or insurance detail (role ambiguous)"
+K2Q30B,Excluded,Not assigned (excluded or label/design variable),Skip-pattern follow-up of a condition
+K2Q30C,Excluded,Not assigned (excluded or label/design variable),Skip-pattern follow-up of a condition
+K2Q31B,Excluded,Not assigned (excluded or label/design variable),Skip-pattern follow-up of a condition
+K2Q31C,Excluded,Not assigned (excluded or label/design variable),Skip-pattern follow-up of a condition
+K2Q32B,Excluded,Not assigned (excluded or label/design variable),Skip-pattern follow-up of a condition
+K2Q32C,Excluded,Not assigned (excluded or label/design variable),Skip-pattern follow-up of a condition
+K2Q33B,Excluded,Not assigned (excluded or label/design variable),Skip-pattern follow-up of a condition
+K2Q33C,Excluded,Not assigned (excluded or label/design variable),Skip-pattern follow-up of a condition
+K2Q34B,Excluded,Not assigned (excluded or label/design variable),Skip-pattern follow-up of a condition
+K2Q34C,Excluded,Not assigned (excluded or label/design variable),Skip-pattern follow-up of a condition
+K2Q36B,Excluded,Not assigned (excluded or label/design variable),Skip-pattern follow-up of a condition
+K2Q36C,Excluded,Not assigned (excluded or label/design variable),Skip-pattern follow-up of a condition
+K2Q37B,Excluded,Not assigned (excluded or label/design variable),Skip-pattern follow-up of a condition
+K2Q37C,Excluded,Not assigned (excluded or label/design variable),Skip-pattern follow-up of a condition
+K2Q38B,Excluded,Not assigned (excluded or label/design variable),Skip-pattern follow-up of a condition
+K2Q38C,Excluded,Not assigned (excluded or label/design variable),Skip-pattern follow-up of a condition
+K2Q40B,Excluded,Not assigned (excluded or label/design variable),Skip-pattern follow-up of a condition
+K2Q40C,Excluded,Not assigned (excluded or label/design variable),Skip-pattern follow-up of a condition
+K2Q42B,Excluded,Not assigned (excluded or label/design variable),Skip-pattern follow-up of a condition
+K2Q42C,Excluded,Not assigned (excluded or label/design variable),Skip-pattern follow-up of a condition
+K2Q60B,Excluded,Not assigned (excluded or label/design variable),Skip-pattern follow-up of a condition
+K2Q60C,Excluded,Not assigned (excluded or label/design variable),Skip-pattern follow-up of a condition
+K3Q04_R,Excluded,Not assigned (excluded or label/design variable),"Health-care access, use or insurance detail (role ambiguous)"
+K3Q20,Excluded,Not assigned (excluded or label/design variable),"Health-care access, use or insurance detail (role ambiguous)"
+K3Q21B,Excluded,Not assigned (excluded or label/design variable),"Health-care access, use or insurance detail (role ambiguous)"
+K3Q22,Excluded,Not assigned (excluded or label/design variable),"Health-care access, use or insurance detail (role ambiguous)"
+K3Q25,Excluded,Not assigned (excluded or label/design variable),"Health-care access, use or insurance detail (role ambiguous)"
+K4Q01,Excluded,Not assigned (excluded or label/design variable),"Health-care access, use or insurance detail (role ambiguous)"
+K4Q04_R,Excluded,Not assigned (excluded or label/design variable),"Health-care access, use or insurance detail (role ambiguous)"
+K4Q20R,Excluded,Not assigned (excluded or label/design variable),"Health-care access, use or insurance detail (role ambiguous)"
+K4Q28X01,Excluded,Not assigned (excluded or label/design variable),"Health-care access, use or insurance detail (role ambiguous)"
+K4Q28X02,Excluded,Not assigned (excluded or label/design variable),"Health-care access, use or insurance detail (role ambiguous)"
+K4Q28X03,Excluded,Not assigned (excluded or label/design variable),"Health-care access, use or insurance detail (role ambiguous)"
+K4Q28X05,Excluded,Not assigned (excluded or label/design variable),"Health-care access, use or insurance detail (role ambiguous)"
+K4Q28X_EAR,Excluded,Not assigned (excluded or label/design variable),"Health-care access, use or insurance detail (role ambiguous)"
+K5Q40,Excluded,Not assigned (excluded or label/design variable),"Health-care access, use or insurance detail (role ambiguous)"
+K5Q41,Excluded,Not assigned (excluded or label/design variable),"Health-care access, use or insurance detail (role ambiguous)"
+K5Q42,Excluded,Not assigned (excluded or label/design variable),"Health-care access, use or insurance detail (role ambiguous)"
+K5Q43,Excluded,Not assigned (excluded or label/design variable),"Health-care access, use or insurance detail (role ambiguous)"
+K5Q44,Excluded,Not assigned (excluded or label/design variable),"Health-care access, use or insurance detail (role ambiguous)"
+K6Q41R_STILL,Excluded,Not assigned (excluded or label/design variable),Asked only for ages 0-5
+K6Q42R_NEVER,Excluded,Not assigned (excluded or label/design variable),Asked only for ages 0-5
+K6Q43R_NEVER,Excluded,Not assigned (excluded or label/design variable),Asked only for ages 0-5
+LIVEUSA_MO,Excluded,Not assigned (excluded or label/design variable),Second-caregiver or migration detail
+LIVEUSA_YR,Excluded,Not assigned (excluded or label/design variable),Second-caregiver or migration detail
+MPC_YN,Excluded,Not assigned (excluded or label/design variable),Redundant recode of a retained variable
+NOTELIG,Excluded,Not assigned (excluded or label/design variable),"Health-care access, use or insurance detail (role ambiguous)"
+NOTOPEN,Excluded,Not assigned (excluded or label/design variable),"Health-care access, use or insurance detail (role ambiguous)"
+S4Q01,Excluded,Not assigned (excluded or label/design variable),"Health-care access, use or insurance detail (role ambiguous)"
+SC_AGE_LT10,Excluded,Not assigned (excluded or label/design variable),Redundant recode of a retained variable
+SC_AGE_LT4,Excluded,Not assigned (excluded or label/design variable),Redundant recode of a retained variable
+SC_AGE_LT6,Excluded,Not assigned (excluded or label/design variable),Redundant recode of a retained variable
+SC_AGE_LT9,Excluded,Not assigned (excluded or label/design variable),Redundant recode of a retained variable
+SC_AIAN,Excluded,Not assigned (excluded or label/design variable),Redundant recode of a retained variable
+SC_ASIAN,Excluded,Not assigned (excluded or label/design variable),Redundant recode of a retained variable
+SC_HISPANIC_R_IF,Excluded,Not assigned (excluded or label/design variable),"Survey design, identifiers, weights, imputation flags"
+SC_NHPI,Excluded,Not assigned (excluded or label/design variable),Redundant recode of a retained variable
+SC_RACER,Excluded,Not assigned (excluded or label/design variable),Redundant recode of a retained variable
+SC_RACE_R_IF,Excluded,Not assigned (excluded or label/design variable),"Survey design, identifiers, weights, imputation flags"
+SC_SEX_IF,Excluded,Not assigned (excluded or label/design variable),"Survey design, identifiers, weights, imputation flags"
+STRATUM,Excluded,Not assigned (excluded or label/design variable),"Survey design, identifiers, weights, imputation flags"
+TRANSPORTCC,Excluded,Not assigned (excluded or label/design variable),"Health-care access, use or insurance detail (role ambiguous)"
+TRICARE,Excluded,Not assigned (excluded or label/design variable),"Health-care access, use or insurance detail (role ambiguous)"
+USUALGO,Excluded,Not assigned (excluded or label/design variable),"Health-care access, use or insurance detail (role ambiguous)"
+USUALSICK,Excluded,Not assigned (excluded or label/design variable),"Health-care access, use or insurance detail (role ambiguous)"

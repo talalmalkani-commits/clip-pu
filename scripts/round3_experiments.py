@@ -886,12 +886,12 @@ if RUN3["R16"]:
         stamp(f"R16 seed {sd}")
     d = pd.DataFrame(rows); show("R16_recalibration_by_seed", d)
     show("R16_recalibration_summary", d.groupby(["temperature", "helper"]).mean(numeric_only=True).reset_index())
-    raw = d[d.helper == "raw"].set_index(["seed", "temperature"]); rc = d[d.helper == "recalibrated"].set_index(["seed", "temperature"])
+    rawh = d[d.helper == "raw"].set_index(["seed", "temperature"]); rc = d[d.helper == "recalibrated"].set_index(["seed", "temperature"])
     rule = []
     for tau in (5e-4, 1e-3, 2e-3, 3e-3):
-        flag = raw.clip_mass > tau
+        flag = rawh.clip_mass > tau
         for split in ("val", "test"):
-            helped = rc[f"ECE_{split}"] < raw[f"ECE_{split}"]
+            helped = rc[f"ECE_{split}"] < rawh[f"ECE_{split}"]
             rule.append(dict(tau=tau, judged_on=split, n_cases=len(flag), n_flagged=int(flag.sum()), n_helped=int(helped.sum()),
                              flagged_and_helped=int((flag & helped).sum()), not_flagged_and_not_helped=int((~flag & ~helped).sum()),
                              accuracy=float(np.mean(flag == helped))))
